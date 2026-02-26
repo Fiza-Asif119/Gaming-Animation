@@ -1,0 +1,26 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+#container{
+    background-image: url('https://images.squarespace-cdn.com/content/v1/5d7b921aa20ea468a889fb20/1568380647526-YX9J52FU8INU1YFJS65P/njPhhkca.gif');
+    background-position: bottom;
+    background-size: cover;
+    background-repeat: no-repeat;
+    width: 100%;
+    height: 100vh;
+    position: relative;
+}
+.char{
+    width: 160px;
+    position: absolute;
+    bottom: 15px;
+}
+#char1{
+    left: 20px;
+}
+#char2{
+    right: 20px;
+    transform: scaleX(-1);
+}
